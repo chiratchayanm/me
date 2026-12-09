@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="th" data-bs-theme="light">
+    <head>
+        <title>Resume - ประวัติส่วนตัว</title>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+        <!-- Google Fonts: Prompt -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+
+        <!-- Bootstrap CSS v5.3.8 -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous"
+        />
+
+        <style>
+            body {
+                font-family: "Prompt", sans-serif;
+                background-color: #f0f7ff;
+                color: #1e293b;
+            }
+
+            .profile-avatar {
+                width: 96px;
+                height: 96px;
+                object-fit: cover;
+                border: 3px solid rgba(255, 255, 255, 0.85);
+            }
+
+            .sidebar-nav .nav-link {
+                color: #1e3a8a;
+                border-radius: 0.5rem;
+                padding: 0.65rem 0.9rem;
+                margin-bottom: 0.35rem;
+                font-weight: 500;
+            }
+
+            .sidebar-nav .nav-link:hover {
+                background-color: #dbeafe;
+                color: #1d4ed8;
+            }
+
+            .sidebar-nav .nav-link.active {
+                background-color: #0d6efd;
+                color: #ffffff;
+            }
+
+            .section-badge {
+                background-color: #e0f2fe;
+                color: #0369a1;
+                font-weight: 500;
+            }
+        </style>
+    </head>
+
+    <body>
+        <!-- Top Blue Navbar -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm sticky-top">
+            <div class="container">
+                <a class="navbar-brand fw-semibold" href="#about">RESUME | ประวัติส่วนตัว</a>
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#topNavbar"
+                    aria-controls="topNavbar"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="topNavbar">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#about">เกี่ยวกับฉัน</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#experience">ประสบการณ์</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#education">การศึกษา</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#skills">ทักษะ</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">ติดต่อ</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Layout: Left Sidebar Navbar + Right Resume Content -->
+        <main class="container py-4">
+            <div class="row g-4">
+                <!-- Left Column: Personal Info inside Sidebar Navbar -->
+                <aside class="col-12 col-lg-4">
+                    <div class="card border-0 shadow-sm rounded-4 overflow-hidden sticky-lg-top" style="top: 4.75rem;">
+                        <div class="bg-primary text-white text-center p-4">
+                            <img
+                                src="cute.jpg"
+                                alt="รูปโปรไฟล์"
+                                class="rounded-circle profile-avatar mb-3 shadow-sm"
+                            />
+                            <h4 class="fw-bold mb-1">จิรัชญา นมขุนทด</h4>
+                            <p class="mb-0 text-white-50">นักศึกษา / Frontend</p>
+                        </div>
+
+                        <div class="card-body p-4">
+                            <!-- Personal Details -->
+                            <h6 class="text-primary fw-semibold mb-3">รายละเอียดส่วนตัว</h6>
+                            <ul class="list-unstyled small mb-4">
+                                <li class="mb-2">
+                                    <span class="text-secondary d-block">วันเกิด</span>
+                                    <span class="fw-medium">23 กันยายน 2547</span>
+                                </li>
+                                <li class="mb-2">
+                                    <span class="text-secondary d-block">ที่อยู่</span>
+                                    <span class="fw-medium">ต.โพธิ์กลาง อ.เมือง จ.นครราชสีมา</span>
+                                </li>
+                                <li class="mb-2">
+                                    <span class="text-secondary d-block">โทรศัพท์</span>
+                                    <span class="fw-medium">087-255-5655</span>
+                                </li>
+                                <li class="mb-2">
+                                    <span class="text-secondary d-block">อีเมล</span>
+                                    <span class="fw-medium">chiratchaya.nm@rmuti.ac.th</span>
+                                </li>
+                            </ul>
+
+                            <hr class="border-primary-subtle my-3" />
+
+                            <!-- Left Vertical Navbar Menu -->
+                            <h6 class="text-primary fw-semibold mb-2">เมนูนำทางประวัติ</h6>
+                            <nav class="nav flex-column sidebar-nav" aria-label="เมนูด้านซ้าย">
+                                <a class="nav-link active" href="#about">ข้อมูลส่วนตัวและเป้าหมาย</a>
+                                <a class="nav-link" href="#experience">ประสบการณ์ทำงานและฝึกงาน</a>
+                                <a class="nav-link" href="#education">ประวัติการศึกษา</a>
+                                <a class="nav-link" href="#skills">ทักษะและความสามารถ</a>
+                                <a class="nav-link" href="#contact">ช่องทางการติดต่อ</a>
+                            </nav>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- Right Column: Resume Sections -->
+                <div class="col-12 col-lg-8">
+                    <!-- About -->
+                    <section id="about" class="card border-0 shadow-sm rounded-4 mb-4">
+                        <div class="card-body p-4">
+                            <span class="badge section-badge rounded-pill mb-2">About Me</span>
+                            <h3 class="fw-semibold text-primary mb-3">เกี่ยวกับฉัน</h3>
+                            <p class="mb-0 text-secondary lh-lg">
+                                ผู้สนใจด้านการออกแบบและพัฒนาระบบสารสนเทศและเว็บไซต์ที่ใช้งานง่าย สวยงาม และรองรับทุกหน้าจอ
+                                ถนัดการวางโครงสร้างหน้าเว็บด้วย HTML5, CSS3, Bootstrap 5 และการเชื่อมโยงข้อมูลอย่างเป็นระบบ
+                                พร้อมเรียนรู้เทคโนโลยีใหม่ ๆ และทำงานร่วมกับทีมได้อย่างมีประสิทธิภาพ
+                            </p>
+                        </div>
+                    </section>
+
+                    <!-- Experience -->
+                    <section id="experience" class="card border-0 shadow-sm rounded-4 mb-4">
+                        <div class="card-body p-4">
+                            <span class="badge section-badge rounded-pill mb-2">Experience</span>
+                            <h3 class="fw-semibold text-primary mb-3">ประสบการณ์ทำงานและฝึกงาน</h3>
+
+                            <div class="border-start border-3 border-primary ps-3 mb-4">
+                                <div class="d-flex flex-wrap justify-content-between align-items-center mb-1">
+                                    <h5 class="fw-semibold mb-0">นักศึกษาฝึกงานตำแหน่ง Web Developer</h5>
+                                    <span class="badge bg-primary-subtle text-primary">มิ.ย. 2568 - ต.ค. 2568</span>
+                                </div>
+                                <p class="text-primary small fw-medium mb-2">บริษัท เทคโนโลยีดิจิทัล จำกัด</p>
+                                <p class="text-secondary small mb-0">
+                                    ออกแบบและพัฒนาหน้าเว็บระบบจัดการข้อมูลภายในองค์กรด้วย Bootstrap 5 ปรับปรุงความสวยงามของตารางและฟอร์ม
+                                    และทดสอบการแสดงผลบนอุปกรณ์ต่าง ๆ
+                                </p>
+                            </div>
+
+                            <div class="border-start border-3 border-info ps-3">
+                                <div class="d-flex flex-wrap justify-content-between align-items-center mb-1">
+                                    <h5 class="fw-semibold mb-0">ผู้ช่วยดูแลระบบและจัดทำรายงานข้อมูล</h5>
+                                    <span class="badge bg-info-subtle text-info-emphasis">2567 - 2568</span>
+                                </div>
+                                <p class="text-primary small fw-medium mb-2">โครงการระบบสารสนเทศเพื่อการบริหาร</p>
+                                <p class="text-secondary small mb-0">
+                                    รวบรวม ตรวจสอบ และจัดระเบียบข้อมูลสำหรับสร้างรายงานสรุปผลและการแสดงผลผ่านหน้าเว็บ
+                                </p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Education -->
+                    <section id="education" class="card border-0 shadow-sm rounded-4 mb-4">
+                        <div class="card-body p-4">
+                            <span class="badge section-badge rounded-pill mb-2">Education</span>
+                            <h3 class="fw-semibold text-primary mb-3">ประวัติการศึกษา</h3>
+
+                            <div class="p-3 rounded-3 bg-primary-subtle bg-opacity-50">
+                                <div class="d-flex flex-wrap justify-content-between align-items-center mb-1">
+                                    <h5 class="fw-semibold text-primary mb-0">ปริญญาตรี สาขาระบบสารสนเทศ</h5>
+                                    <span class="badge bg-primary">2565 - ปัจจุบัน</span>
+                                </div>
+                                <p class="mb-1 fw-medium">คณะบริหารธุรกิจ มหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน</p>
+                                <p class="small text-secondary mb-0">เกรดเฉลี่ยสะสม (GPAX): 3.45</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Skills -->
+                    <section id="skills" class="card border-0 shadow-sm rounded-4 mb-4">
+                        <div class="card-body p-4">
+                            <span class="badge section-badge rounded-pill mb-2">Skills</span>
+                            <h3 class="fw-semibold text-primary mb-3">ทักษะและความสามารถ</h3>
+
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="p-3 border border-primary-subtle rounded-3 h-100">
+                                        <h6 class="fw-semibold text-primary">Frontend & Web UI</h6>
+                                        <p class="small text-secondary mb-0">
+                                            HTML5, CSS3, Bootstrap 5, Responsive Design, จัดวาง Layout และ UI Components
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="p-3 border border-primary-subtle rounded-3 h-100">
+                                        <h6 class="fw-semibold text-primary">Data & Tools</h6>
+                                        <p class="small text-secondary mb-0">
+                                            Microsoft Excel, การจัดการฐานข้อมูลเบื้องต้น, Git / GitHub, การทำเอกสารนำเสนอ
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Contact -->
+                    <section id="contact" class="card border-0 shadow-sm rounded-4">
+                        <div class="card-body p-4">
+                            <span class="badge section-badge rounded-pill mb-2">Contact</span>
+                            <h3 class="fw-semibold text-primary mb-3">ช่องทางการติดต่อ</h3>
+                            <div class="row g-3 small">
+                                <div class="col-sm-6">
+                                    <div class="p-3 bg-light rounded-3">
+                                        <div class="text-secondary">อีเมล</div>
+                                        <div class="fw-medium text-primary">kittipong.example@email.com</div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <div class="p-3 bg-light rounded-3">
+                                        <div class="text-secondary">เบอร์โทรศัพท์</div>
+                                        <div class="fw-medium text-primary">081-234-5678</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </main>
+
+        <footer class="bg-primary text-white text-center py-3 mt-4">
+            <div class="container small">© 2026 Resume | ออกแบบด้วย HTML5 และ Bootstrap 5</div>
+        </footer>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"
+        ></script>
+    </body>
+</html>
